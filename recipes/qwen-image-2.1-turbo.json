@@ -6,7 +6,7 @@
   ],
   "family": "qwen_image21",
   "min_shiso_version": "0.2.5",
-  "description": "Qwen-Image-2.1-Turbo 7B 8-step text-to-image (RGBA), INT8 ConvRot transformer with a Qwen3-VL-8B INT8 text encoder. Qwen Research License: non-commercial use only. Transparent backgrounds via the BiRefNet_dynamic background remover (MIT).",
+  "description": "Qwen-Image-2.1-Turbo 7B 8-step text-to-image (RGBA), INT8 ConvRot transformer with a Qwen3-VL-8B INT8 text encoder. Qwen Research License: non-commercial use only. Transparent backgrounds via the BiRefNet_dynamic background remover (MIT), which is also served on its own as birefnet-dynamic: send one picture, get it back cut out.",
   "tags": [
     "image-generation",
     "rgba",
@@ -120,6 +120,7 @@
         },
         "image_matte": {
           "provider": "huggingface",
+          "serve_as": "birefnet-dynamic",
           "repo": "ZhengPeng7/BiRefNet_dynamic",
           "revision": "280306042f57b7a33854319da62fd86aaa89ec4c",
           "entry": "model.safetensors",
