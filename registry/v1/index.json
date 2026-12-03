@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T14:58:42.980501Z",
+  "generated_at": "2026-12-03T02:10:05.421518Z",
   "models": [
     {
       "name": "clef",
@@ -287,9 +287,9 @@
       "outputs": [
         "image"
       ],
-      "updated_at": "2026-11-30T17:58:40+03:00",
+      "updated_at": "2026-11-30T18:21:34+03:00",
       "manifest": "models/qwen-image-2.1-turbo/index.json",
-      "manifest_sha256": "d9752ae28a5d4586a7153b721a6b2a86254df1710e183cc838fb04fb0c1b0480",
+      "manifest_sha256": "b19353aa489ebcff4dd34234d7fce6388cbace3e23252655d43b5c2f08bd4c6e",
       "variants": [
         {
           "key": "int8",
@@ -323,9 +323,9 @@
       "outputs": [
         "image"
       ],
-      "updated_at": "2026-11-30T17:58:40+03:00",
+      "updated_at": "2026-11-30T18:21:34+03:00",
       "manifest": "models/qwen-image-2.1-viggle-turbo/index.json",
-      "manifest_sha256": "930bbb79fec55a5686c9eaf7ca4aa9a29d2b93a373ced5404b46cc7f04a4f02e",
+      "manifest_sha256": "7a3266462946f00c29adeebeec5ad209ff51219da213734830187dc169b40490",
       "variants": [
         {
           "key": "int8",
@@ -617,6 +617,42 @@
           "quant": "exl3-4.05bpw",
           "min_ram_bytes": 68719476736,
           "disk_bytes": 110035045724
+        }
+      ]
+    },
+    {
+      "name": "rmbg-2.0",
+      "aliases": [],
+      "family": "birefnet",
+      "min_shiso_version": "0.2.5",
+      "description": "BRIA RMBG-2.0 background remover (BiRefNet, Swin-L backbone): send one picture of any size on the image routes, get it back as a transparent PNG at its own size. Trained on 1024x1024; every picture is read at that square and its matte stretched back. CC BY-NC 4.0: non-commercial use only; commercial use needs an agreement with BRIA.",
+      "tags": [
+        "background-removal",
+        "rgba",
+        "non-commercial",
+        "transparent-background"
+      ],
+      "tasks": [
+        "image_generation"
+      ],
+      "inputs": [
+        "image"
+      ],
+      "outputs": [
+        "image"
+      ],
+      "updated_at": "2026-12-03T05:10:02+03:00",
+      "manifest": "models/rmbg-2.0/index.json",
+      "manifest_sha256": "1dae91b4aea6a0f5019a19c6e4fa36a66edab178cd36bf875507f8c2435a77fb",
+      "variants": [
+        {
+          "key": "f32",
+          "backends": [
+            "metal"
+          ],
+          "quant": "f32",
+          "min_ram_bytes": 8589934592,
+          "disk_bytes": 884879261
         }
       ]
     },
