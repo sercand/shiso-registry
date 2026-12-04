@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en" data-density="comfortable">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>qwen4-35b-a3b · shiso hub</title>
+<meta name="description" content="Qwen4 35B-A3B sparse hybrid-attention MoE with SSD-streamed Q8_0 n-gram (PLE) embeddings, built-in MTP draft head and BF16 vision tower">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body class="shiso">
+<header class="s-topbar wrap">
+  <a class="brand" href="../../"><span class="leaf" aria-hidden="true"></span>shiso <span class="s-muted">hub</span></a>
+  <nav class="s-row">
+    <a class="s-btn s-btn--ghost" href="../../">Models</a>
+    <a class="s-btn s-btn--ghost" href="../../registry/v1/index.json">Index JSON</a>
+  </nav>
+</header>
+<main class="wrap">
+
+<nav class="crumbs"><a href="../../">Models</a> <span aria-hidden="true">/</span> qwen4-35b-a3b</nav>
+
+<section class="model-head">
+  <div>
+    <h1 class="s-h1">qwen4-35b-a3b</h1>
+    <p class="s-muted" style="margin:0">also <code>qwen4</code></p>
+    <p class="lede">Qwen4 35B-A3B sparse hybrid-attention MoE with SSD-streamed Q8_0 n-gram (PLE) embeddings, built-in MTP draft head and BF16 vision tower</p>
+    <div class="pills">
+      <span class="s-pill s-pill--soft">Chat</span>
+      <span class="s-pill">vision</span><span class="s-pill">tools</span>
+    </div>
+  </div>
+  <div class="quick">
+    <div class="cmd s-inset"><code>shiso pull qwen4-35b-a3b</code><button class="s-btn s-btn--sm s-btn--outline" data-copy="shiso pull qwen4-35b-a3b" type="button">Copy</button></div>
+    <div class="cmd s-inset"><code>shiso serve qwen4-35b-a3b</code><button class="s-btn s-btn--sm s-btn--outline" data-copy="shiso serve qwen4-35b-a3b" type="button">Copy</button></div>
+    <p class="s-muted s-small" style="margin:0">A bare pull takes the first variant that fits this host.</p>
+  </div>
+</section>
+
+<section class="s-card">
+  <dl class="s-facts">
+    <div><dt>Family</dt><dd>qwen4exp</dd></div>
+    
+    
+    
+    <div><dt>Input</dt><dd>text, image, video</dd></div>
+    <div><dt>Output</dt><dd>text</dd></div>
+    <div><dt>Features</dt><dd>Tool calls, Reasoning <span class="s-muted">(effort: none, low, medium, xhigh)</span></dd></div>
+    <div><dt>License</dt><dd>apache-2.0</dd></div>
+    
+    <div><dt>Updated</dt><dd>2026-12-04</dd></div>
+  </dl>
+</section>
+
+<section class="section">
+  <h2 class="s-h2" id="variants">Variants</h2>
+  <div class="s-card"><div class="s-table-wrap">
+  <table class="s-table">
+    <thead><tr><th>Variant</th><th>Quant</th><th>Runs on</th><th class="num">RAM</th><th class="num">Disk</th><th>Needs</th><th>Pull</th></tr></thead>
+    <tbody>
+    
+      <tr>
+        <td><code>ud-q4_k_xl</code></td>
+        <td>UD-Q4_K_XL + Q8_0 PLE</td>
+        <td><span class="s-mono">metal</span>, <span class="s-mono">cuda</span></td>
+        <td class="num">32 GiB<span class="s-muted"> · 64 GiB rec.</span></td>
+        <td class="num">44.2 GiB</td>
+        <td>CUDA sm80+</td>
+        <td><button class="s-btn s-btn--sm" data-copy="shiso pull qwen4-35b-a3b" type="button" title="shiso pull qwen4-35b-a3b">Copy pull</button></td>
+      </tr>
+    
+    </tbody>
+  </table>
+  </div></div>
+</section>
+
+<section class="section">
+  <h2 class="s-h2" id="benchmarks">Throughput</h2>
+  
+  <p class="s-muted">Not measured yet. Run <code>shiso-registry bench qwen4-35b-a3b</code> on a device with the model installed and commit the record.</p>
+  
+</section>
+
+
+
+<section class="section">
+  <h2 class="s-h2" id="files">Files</h2>
+  
+  <details class="s-card">
+    <summary><code>ud-q4_k_xl</code> <span class="s-muted">44.2 GiB · 2 components</span></summary>
+    <p class="s-small">Server defaults: <code>ctx = 131072</code>, <code>max_num_seqs = 4</code>, <code>spec_k = 2</code>, <code>solo_prefill_chunk = 4096</code></p>
+    
+    <h3 class="s-h3">base <a class="s-small" href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/85a51187d937d87d799be9a10fa30732ee31432c" rel="noopener noreferrer">unsloth/Qwen4-35B-A3B-GGUF@85a51187d9</a></h3>
+    <div class="s-table-wrap">
+    <table class="s-table">
+      <thead><tr><th>File</th><th class="num">Size</th><th>SHA-256</th></tr></thead>
+      <tbody>
+      
+        <tr><td><code>UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf</code> <span class="s-pill">entry</span></td><td class="num">23 GiB</td><td><code title="c70ce391c1a6bb464837e52c5c5648292cb48b7ab38fb01b2238ed0676b97cb8">c70ce391c1a6…</code></td></tr>
+      
+        <tr><td><code>engram/Qwen4-35B-A3B-engram-Q8_0.gguf_file</code> <span class="s-pill">→ ngram</span></td><td class="num">20.3 GiB</td><td><code title="0d6fdae2bf06db3dc0275cc307f147b2b4f74d0c1406f22713a6ee45ce4e31ec">0d6fdae2bf06…</code></td></tr>
+      
+        <tr><td><code>mmproj-BF16.gguf</code> <span class="s-pill">→ vision</span></td><td class="num">0.8 GiB</td><td><code title="db3ccef727493272bd338ca87a3e186caaf5fe442118de1c561f7e07ac15a70e">db3ccef72749…</code></td></tr>
+      
+      </tbody>
+    </table>
+    </div>
+    
+    <h3 class="s-h3">config <a class="s-small" href="https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/849378c8db0d4537b7c6731738147378729d8920" rel="noopener noreferrer">Qwen/Qwen4-35B-A3B@849378c8db</a></h3>
+    <div class="s-table-wrap">
+    <table class="s-table">
+      <thead><tr><th>File</th><th class="num">Size</th><th>SHA-256</th></tr></thead>
+      <tbody>
+      
+        <tr><td><code>config.json</code> <span class="s-pill">entry</span></td><td class="num">0 GiB</td><td><code title="14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba">14f1a7430d1a…</code></td></tr>
+      
+        <tr><td><code>generation_config.json</code></td><td class="num">0 GiB</td><td><code title="fd7aeda4b1c5c23c80381ab32a06bde66a1da9a0266a3ae75eff7395c83a09fc">fd7aeda4b1c5…</code></td></tr>
+      
+        <tr><td><code>preprocessor_config.json</code></td><td class="num">0 GiB</td><td><code title="87f21cf5bc2c54d3932ae6f9c1a7a7bae4fa08f622a78b92242ff291f1aaad3b">87f21cf5bc2c…</code></td></tr>
+      
+        <tr><td><code>tokenizer-compat/chat_template.jinja</code></td><td class="num">0 GiB</td><td><code title="33d8fe1cbc49b3320af4afe54b00b9cb14dbf26745e2284fa601bbf46eb958e0">33d8fe1cbc49…</code></td></tr>
+      
+        <tr><td><code>tokenizer-compat/merges.txt</code></td><td class="num">0 GiB</td><td><code title="c816d8f77053cf52c4e3f7eca130460b3f6cc72c1eac31bb0251db38a86a75dd">c816d8f77053…</code></td></tr>
+      
+        <tr><td><code>tokenizer-compat/tokenizer.json</code></td><td class="num">0 GiB</td><td><code title="acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e">acfb8b5f1aef…</code></td></tr>
+      
+        <tr><td><code>tokenizer-compat/tokenizer_config.json</code></td><td class="num">0 GiB</td><td><code title="316eca8075beddb07a7b31357de252d0a208b9e550d44ec723459e46c8dafda9">316eca8075be…</code></td></tr>
+      
+        <tr><td><code>tokenizer-compat/vocab.json</code></td><td class="num">0 GiB</td><td><code title="af00aa80af1c7596b813f6f4123ffc70791aeafcf903f66dc5506cf8d93b7b42">af00aa80af1c…</code></td></tr>
+      
+        <tr><td><code>video_preprocessor_config.json</code></td><td class="num">0 GiB</td><td><code title="c84e9c5e79d3d05b7cdd19362a03d9b41cc1cc1af4c41b7ddabe399c1628a85a">c84e9c5e79d3…</code></td></tr>
+      
+      </tbody>
+    </table>
+    </div>
+    
+  </details>
+  
+  <p class="s-small"><a href="../../registry/v1/models/qwen4-35b-a3b/index.json">Manifest JSON</a></p>
+</section>
+
+
+<section class="section">
+  <h2 class="s-h2" id="card">Model card</h2>
+  <p class="s-muted s-small" style="margin:0">From <a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/blob/85a51187d937d87d799be9a10fa30732ee31432c/README.md" rel="noopener noreferrer">the README on Hugging Face</a> at the pinned revision.</p>
+  <article class="s-card readme"><h1>Read our How to <a href="https://unsloth.ai/docs/models/qwen4" rel="noopener noreferrer nofollow">Run Qwen4-35B-A3B Guide!</a></h1>
+<div>
+  <p>
+    <em><a href="https://unsloth.ai/docs/basics/dynamic-3.0-ggufs" rel="noopener noreferrer nofollow">Unsloth Dynamic v3.1 GGUFs</a> achieve superior accuracy for local inference.</em>
+  </p>
+  <div>
+    <a href="https://github.com/unslothai/unsloth/" rel="noopener noreferrer nofollow">
+      <img src="https://github.com/unslothai/unsloth/raw/main/images/unsloth%20new%20logo.png" width="133">
+    </a>
+    <a href="https://discord.gg/unsloth" rel="noopener noreferrer nofollow">
+      <img src="https://github.com/unslothai/unsloth/raw/main/images/Discord%20button.png" width="173">
+    </a>
+    <a href="https://unsloth.ai/docs/models/qwen4" rel="noopener noreferrer nofollow">
+      <img src="https://raw.githubusercontent.com/unslothai/unsloth/refs/heads/main/images/documentation%20green%20button.png" width="143">
+    </a>
+  </div>
+    <ul>
+    <li>Qwen4’s Engram offloads to SSD, reducing RAM/VRAM use. <a href="https://github.com/unslothai/unsloth/" rel="noopener noreferrer nofollow">Unsloth Desktop</a> automates this, enabling 3-bit GGUF run on 18GB RAM. You can swap n-grams. <a href="https://unsloth.ai/docs/models/qwen4#mix-n-match-the-engram" rel="noopener noreferrer nofollow">Engram Guide</a></li>
+    <li>MTP (optional) is built into every quant for faster inference. <a href="https://unsloth.ai/docs/models/qwen4#mtp-speculative-decoding" rel="noopener noreferrer nofollow">Read MTP Guide</a></li>
+    <li>To run, use <a href="https://unsloth.ai/docs/desktop" rel="noopener noreferrer nofollow">Unsloth Desktop</a> app or llama.cpp. See Qwen4-35B-A3B running in Unsloth Desktop:</li>
+    </ul>
+</div>
+<img width="900" alt="Qwen4-35B-A3B running in Unsloth Desktop" src="https://unsloth.ai/docs/~gitbook/image?url=https%3A%2F%2F3215535692-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FxhOjnexMCB3dmuQFQ2Zq%252Fuploads%252F1BsX4t32qLOQKC736Vcu%252FAllFour_grid.gif%3Falt%3Dmedia%26token%3Df4000742-8d4e-4d9b-9cc0-e66e8334b8da&amp;width=768&amp;dpr=3&amp;quality=100&amp;sign=1e844b9172e35de6a8e8231260c5732b&amp;sv=3">
+<hr>
+<h1>Qwen4-35B-A3B</h1>
+<p>Since the release of Qwen3.8-Flash-Next, the community has embraced the Qwen4 architecture with remarkable creativity. Built for efficient inference, the Qwen4 architecture has already found its way into a wide range of new use cases through community-driven work, especially in local, self-hosted deployment.</p>
+<p>Meanwhile, we've been pushing hard to unlock the full potential of this next-generation architecture, culminating in <a href="https://qwen.ai/blog?id=qwen4-max" rel="noopener noreferrer nofollow">Qwen4-Max</a>, the flagship of the Qwen4 series: an ultra-sparse model designed for long-horizon agentic applications, with cost-effectiveness optimized across the board.</p>
+<p>Building on the same architecture and training techniques, the Qwen4 open model series is now on its way, making the latest advances in Qwen's frontier AI available to an ever-wider community.</p>
+<h2>Qwen4 Highlights</h2>
+<p>Qwen4 features the following enhancement:</p>
+<ul>
+<li>
+<p><strong>Efficient model architecture design</strong>: Built on a hybrid of linear attention and sparse attention, the Qwen4 architecture delivers outstanding efficiency in long-sequence scenarios — with faster inference and a drastically reduced cache footprint, enabling a native 1,000,000-token context window. Combined with n-gram embeddings, the architecture improves model quality without extra compute or accelerator memory overhead.</p>
+</li>
+<li>
+<p><strong>Significantly enhanced long-horizon agentic capabilities</strong>: Real-world productivity spans virtually every industry and profession. Throughout Qwen4's development, we went deep into the workflows of knowledge work, continually expanding the model's knowledge and capability boundaries, and achieved substantial progress in scenarios that demand sustained, long-term task delivery, with the goal of becoming a truly capable work assistant. Qwen4 also delivers stronger performance in coding for visual and creative deliverables, such as frontend development, 3D modeling, and game development with professional software &amp; tools.</p>
+</li>
+<li>
+<p><strong>Improved token efficiency</strong>: Qwen4 substantially lowers the overall cost of task completion. Tasks require fewer interaction rounds, and within each round, thinking is markedly more concise across all effort levels, with the levels now clearly better separated. Paired with the architectural gains in inference efficiency, tasks complete faster and at lower cost.</p>
+</li>
+</ul>
+<p>For more details, please refer to our blog post <a href="https://qwen.ai/blog?id=qwen4-35b-a3b" rel="noopener noreferrer nofollow">Qwen4-35B-A3B</a>.</p>
+<h2>Model Overview</h2>
+<ul>
+<li>Type: Causal Language Model with Vision Encoder</li>
+<li>Training Stage: Pre-training &amp; Post-training</li>
+<li>Language Model
+<ul>
+<li>Number of Parameters: 35B with 3B activated, plus 20B n-gram embedding and 2B MTP</li>
+<li>Hidden Dimension: 2048</li>
+<li>Token Embedding: 248320 (Padded)</li>
+<li>N-gram Embedding: 10,000,000 (bigrams/trigrams at layer 2)</li>
+<li>Number of Layers: 40</li>
+<li>Hidden Layout: 10 × (3 × (Gated DeltaNet → MoE) → 1 × (Qwen Sparse Attention → MoE))</li>
+<li>Gated DeltaNet:
+<ul>
+<li>Number of Linear Attention Heads: 32 for V and 16 for QK</li>
+<li>Head Dimension: 128</li>
+</ul>
+</li>
+<li>Qwen Sparse Attention:
+<ul>
+<li>Number of Attention Heads: 16 for Q and 2 for KV</li>
+<li>Head Dimension: 256</li>
+<li>Rotary Position Embedding Dimension: 64</li>
+<li>Indexer Structure: MQA with 4 Query Heads and 1 Shared Key Head</li>
+<li>Indexer Head Dimension: 128</li>
+<li>Budget: 512 blocks or 2048 tokens</li>
+</ul>
+</li>
+<li>Mixture Of Experts
+<ul>
+<li>Number of Experts: 256</li>
+<li>Number of Activated Experts: 8 Routed + 1 Shared</li>
+<li>Expert Intermediate Dimension: 512</li>
+</ul>
+</li>
+<li>Gated Residual:
+<ul>
+<li>Number of Branches: 4</li>
+<li>Bottleneck Rank: 256</li>
+</ul>
+</li>
+<li>LM Output: 248320 (Padded)</li>
+<li>MTP: 1 layer, trained with multi-steps</li>
+</ul>
+</li>
+<li>Context Length: 1,048,576 natively.</li>
+</ul>
+<h2>Benchmark Results</h2>
+<blockquote>
+<p>[!Note]
+Benchmark results for Qwen4-35B-A3B are being finalized and will be updated in this section.</p>
+</blockquote>
+<h2>Quickstart</h2>
+<blockquote>
+<p>[!Tip]
+We recommend using the following sets of sampling parameters for generation:</p>
+<ul>
+<li>Thinking Mode: <code>temperature=1.0</code>, <code>top_p=0.95</code>, <code>top_k=20</code>, <code>min_p=0.0</code>, <code>presence_penalty=0.0</code>, <code>repetition_penalty=1.0</code></li>
+<li>Non-thinking Mode: <code>temperature=0.7</code>, <code>top_p=0.80</code>, <code>top_k=20</code>, <code>min_p=0.0</code>, <code>presence_penalty=1.5</code>, <code>repetition_penalty=1.0</code></li>
+</ul>
+<p>Please note that the support for sampling parameters varies according to inference frameworks.</p>
+</blockquote>
+<h4>Thinking Control</h4>
+<p>Qwen4 supports controlling thinking behavior via <code>reasoning_effort</code> and <code>preserve_thinking</code>. By default, Qwen4 operates in thinking mode <code>reasoning_effort=high</code> and <code>preserve_thinking</code> enabled.</p>
+<p>The supported reasoning effort levels are:</p>
+<ul>
+<li><code>xhigh</code>: for complex tasks where quality matters most</li>
+<li><code>high</code>: for common tasks (default)</li>
+<li><code>low</code>: for fast responses with minimal thinking</li>
+<li><code>off</code>: disables thinking entirely</li>
+</ul>
+<p>The <code>enable_thinking</code> switch can still be used and <code>enable_thinking=False</code> is equivalent to <code>reasoning_effort=off</code>. Please also note that the model may judge a task simple enough to answer directly without thinking, even at non-<code>off</code> reasoning effort levels.</p>
+<blockquote>
+<p>[!Tip]
+In multi-turn agentic tasks, lower reasoning effort does not always reduce overall task completion time. Although it may produce faster per-turn responses, it can also lead to insufficient analysis, more failures, and repeated retries, which may increase total latency and token consumption.</p>
+</blockquote>
+<h4>Chat Completions API</h4>
+<p>The Chat Completions API is available in most inference frameworks, as well as on <a href="https://www.qwencloud.com/" rel="noopener noreferrer nofollow">Qwen Cloud</a>. You can call the API directly from your application, or connect it to agentic tools such as Qoder CLI and Qwen Code.</p>
+<p>Below we show an example of calling the API directly. For connecting agentic applications, please refer to the respective guides for each tool.</p>
+<hr>
+<p>Before starting, make sure it is installed and the API key and the API base URL is configured, e.g.:</p>
+<pre><code>pip install -U openai
+
+# Set the following accordingly
+export OPENAI_BASE_URL="http://localhost:8000/v1"
+export OPENAI_API_KEY="EMPTY"
+</code></pre>
+<pre><code>from openai import OpenAI
+# Configured by environment variables
+client = OpenAI()
+
+# Text-only Input
+messages = [
+    {"role": "user", "content": "Write a Python function to merge two sorted linked lists."},
+]
+# Image Input
+# messages = [
+#     {
+#         "role": "user",
+#         "content": [
+#             {
+#                 "type": "image_url",
+#                 "image_url": {
+#                     "url": "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.5/demo/CI_Demo/mathv-1327.jpg"
+#                 }
+#             },
+#             {
+#                 "type": "text",
+#                 "text": "The centres of the four illustrated circles are in the corners of the square. The two big circles touch each other and also the two little circles. With which factor do you have to multiply the radii of the little circles to obtain the radius of the big circles?\nChoices:\n(A) $\\frac{2}{9}$\n(B) $\\sqrt{5}$\n(C) $0.8 \\cdot \\pi$\n(D) 2.5\n(E) $1+\\sqrt{2}$"
+#             }
+#         ]
+#     }
+# ]
+
+# Video Input
+# messages = [
+#     {
+#         "role": "user",
+#         "content": [
+#             {
+#                 "type": "video_url",
+#                 "video_url": {
+#                     "url": "https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.5/demo/video/N1cdUjctpG8.mp4"
+#                 }
+#             },
+#             {
+#                 "type": "text",
+#                 "text": "How many porcelain jars were discovered in the niches located in the primary chamber of the tomb?"
+#             }
+#         ]
+#     }
+# ]
+
+completion = client.chat.completions.create(
+    model="Qwen/Qwen4-35B-A3B",
+    messages=messages,
+    extra_body={
+        "chat_template_kwargs": {
+            "preserve_thinking": True, # on by default
+        },
+    },
+    reasoning_effort="high",  # optional; supported levels: "xhigh", "high", "low", "off" (default: high)
+    stream=True,
+    stream_options={"include_usage": True},
+)
+
+reasoning_content = ""
+answer_content = ""
+is_answering = False
+print("\n" + "=" * 20 + "Reasoning" + "=" * 20 + "\n")
+
+for chunk in completion:
+    if not chunk.choices:
+        print("\nUsage:")
+        print(chunk.usage)
+        continue
+
+    delta = chunk.choices[0].delta
+
+    if hasattr(delta, "reasoning_content") and delta.reasoning_content is not None:
+        if not is_answering:
+            print(delta.reasoning_content, end="", flush=True)
+        reasoning_content += delta.reasoning_content
+    elif hasattr(delta, "reasoning") and delta.reasoning is not None:
+        if not is_answering:
+            print(delta.reasoning, end="", flush=True)
+        reasoning_content += delta.reasoning
+
+    if hasattr(delta, "content") and delta.content:
+        if not is_answering:
+            print("\n" + "=" * 20 + "Answer" + "=" * 20 + "\n")
+            is_answering = True
+        print(delta.content, end="", flush=True)
+        answer_content += delta.content
+
+messages.append({
+    "role": "assistant",
+    "content": answer_content,
+    "reasoning_content": reasoning_content,
+})
+</code></pre>
+<h2>Best Practices</h2>
+<p>To achieve optimal performance, we recommend the following settings:</p>
+<ol>
+<li>
+<p><strong>Sampling Parameters</strong>: We suggest using the following sets of sampling parameters:</p>
+<ul>
+<li>Thinking Mode: <code>temperature=1.0</code>, <code>top_p=0.95</code>, <code>top_k=20</code>, <code>min_p=0.0</code>, <code>presence_penalty=0.0</code>, <code>repetition_penalty=1.0</code></li>
+<li>Non-thinking Mode: <code>temperature=0.7</code>, <code>top_p=0.80</code>, <code>top_k=20</code>, <code>min_p=0.0</code>, <code>presence_penalty=1.5</code>, <code>repetition_penalty=1.0</code></li>
+</ul>
+<p>For supported frameworks, you can adjust the <code>presence_penalty</code> parameter between 0 and 2 to reduce endless repetition. However, using a higher value may occasionally result in language mixing and a slight decrease in model performance.</p>
+</li>
+<li>
+<p><strong>Adequate Output Length</strong>: To optimize performance on agentic tasks, we recommend allocating sufficient output length to allow the model to generate detailed and comprehensive responses. For frameworks that support separate token limits for internal reasoning and final outputs, we suggest the following configuration within the 1M context length:</p>
+<ul>
+<li>Reasoning Content: Set the maximum output length to 262,144 tokens.</li>
+<li>Final Response: Set the maximum output length to 131,072 tokens.</li>
+</ul>
+<p>These settings provide the necessary capacity for complex reasoning while ensuring ample space for high-quality final deliverables.</p>
+</li>
+<li>
+<p><strong>Long Video Understanding</strong>: To optimize inference efficiency for plain text and images, the <code>size</code> parameter in the released <code>video_preprocessor_config.json</code> is conservatively configured. It is recommended to set the <code>longest_edge</code> parameter in the video_preprocessor_config file to 469,762,048 (corresponding to 224k video tokens) to enable higher frame-rate sampling for hour-scale videos and thereby achieve superior performance. For example,</p>
+<pre><code>{"longest_edge": 469762048, "shortest_edge": 4096}
+</code></pre>
+<p>Alternatively, override the default values via engine startup parameters. For implementation details, refer to: <a href="https://github.com/vllm-project/vllm/pull/34330" rel="noopener noreferrer nofollow">vLLM</a> / <a href="https://github.com/sgl-project/sglang/pull/18467" rel="noopener noreferrer nofollow">SGLang</a>.</p>
+</li>
+<li>
+<p><strong>Video Frame Sampling</strong>: When vLLM is launched with <code>--media-io-kwargs '{"video": {"num_frames": -1}}'</code>, video frame sampling can be configured via <code>extra_body</code> (e.g., by setting <code>fps</code>). This feature is currently supported only in vLLM. By default, <code>fps=2</code> and <code>do_sample_frames=True</code>.</p>
+<pre><code># With `do_sample_frames=True`, you can customize the `fps` value to set your desired video sampling rate.
+chat_response = client.chat.completions.create(
+    model="Qwen/Qwen4-35B-A3B",
+    messages=messages,
+    extra_body={
+        "mm_processor_kwargs": {"fps": 2, "do_sample_frames": True},
+    }, 
+)
+</code></pre>
+</li>
+</ol>
+<h2>Safety</h2>
+<p>At Alibaba, we embed model governance—guided by our six principles for AI development (human-centeredness, inclusivity and integrity, privacy protection, safety and reliability, trustworthiness and controllability, and open co-governance)—throughout the entire model lifecycle—from initial design and research through development, training, deployment, and real-world application—ensuring responsible AI is built in by design, not added on as an afterthought. For software engineering training tasks, we have added code security checks on top of functionality checks to strengthen the model’s intrinsic secure-coding capabilities. For cybersecurity, we filter data according to the specific purpose of each task, retaining data for defensive tasks such as vulnerability verification, detection, and remediation, while removing data for offensive tasks aimed at enhancing attack capabilities. For CBRN, we designed dedicated safety data and enhanced Qwen4's safety during the safety post-training stage.</p>
+<h3>Ethics Statement</h3>
+<p>Qwen is intended for lawful, constructive purposes and must not be used to cause harm. It cannot be used to exploit or endanger people, including children, or to promote violence, hate, discrimination, or abuse, or to develop or use CBRN weapons; nor may it be used to infringe privacy, carry out fraud or deception, spread disinformation, engage in cybersecurity abuse, or bypass security safeguards. Qwen is designed to assist people in their work, not to replace professional judgment in high-impact scenarios. Where decisions may carry serious consequences, human expertise and oversight remain essential. Users of Qwen must ensure that all input data is obtained and used lawfully, and that authorization has been obtained from the individuals concerned for any images or videos used. Users must not infringe individuals’ rights in their own images or videos or other personality rights, and must comply with applicable laws and regulations.</p>
+<h1>Citation</h1>
+<p>If you find our work helpful, feel free to give us a cite.</p>
+<pre><code>@misc{qwen4-35ba3b,
+    title  = {{Qwen4-35B-A3B}},
+    author = {{Qwen Team}},
+    month  = {November},
+    year   = {2026},
+    url    = {https://qwen.ai/blog?id=qwen4-35b-a3b}
+}
+</code></pre>
+</article>
+</section>
+
+
+</main>
+<footer class="wrap foot">
+  <p>Every file is pinned to a commit and verified by SHA-256 on download. Built from the shiso registry recipes.</p>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>
