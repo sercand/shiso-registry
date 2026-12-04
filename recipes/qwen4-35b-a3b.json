@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "name": "qwen4-35b-a3b",
+  "aliases": [
+    "qwen4"
+  ],
+  "family": "qwen4exp",
+  "min_shiso_version": "0.2.5",
+  "description": "Qwen4 35B-A3B sparse hybrid-attention MoE with SSD-streamed Q8_0 n-gram (PLE) embeddings, built-in MTP draft head and BF16 vision tower",
+  "tags": [
+    "vision",
+    "tools"
+  ],
+  "tasks": [
+    "chat"
+  ],
+  "modalities": {
+    "inputs": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputs": [
+      "text"
+    ]
+  },
+  "features": {
+    "tools": true,
+    "reasoning": true,
+    "reasoning_efforts": [
+      "none",
+      "low",
+      "medium",
+      "xhigh"
+    ],
+    "default_reasoning_effort": "medium",
+    "structured_output": false
+  },
+  "variants": [
+    {
+      "key": "ud-q4_k_xl",
+      "backends": [
+        "metal",
+        "cuda"
+      ],
+      "quant": "UD-Q4_K_XL + Q8_0 PLE",
+      "requires": {
+        "min_cuda_sm": 80
+      },
+      "requirements": {
+        "min_ram_bytes": 34359738368,
+        "recommended_ram_bytes": 68719476736,
+        "disk_bytes": 47406318349
+      },
+      "components": {
+        "base": {
+          "provider": "huggingface",
+          "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+          "revision": "85a51187d937d87d799be9a10fa30732ee31432c",
+          "entry": "UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf",
+          "files": [
+            {
+              "name": "UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf",
+              "size": 24719106144,
+              "sha256": "c70ce391c1a6bb464837e52c5c5648292cb48b7ab38fb01b2238ed0676b97cb8"
+            },
+            {
+              "name": "engram/Qwen4-35B-A3B-engram-Q8_0.gguf_file",
+              "size": 21760487616,
+              "sha256": "0d6fdae2bf06db3dc0275cc307f147b2b4f74d0c1406f22713a6ee45ce4e31ec",
+              "binds": "ngram"
+            },
+            {
+              "name": "mmproj-BF16.gguf",
+              "size": 902822144,
+              "sha256": "db3ccef727493272bd338ca87a3e186caaf5fe442118de1c561f7e07ac15a70e",
+              "binds": "vision"
+            }
+          ]
+        },
+        "config": {
+          "provider": "huggingface",
+          "repo": "Qwen/Qwen4-35B-A3B",
+          "revision": "849378c8db0d4537b7c6731738147378729d8920",
+          "entry": "config.json",
+          "files": [
+            {
+              "name": "config.json",
+              "size": 3831,
+              "sha256": "14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba"
+            },
+            {
+              "name": "generation_config.json",
+              "size": 201,
+              "sha256": "fd7aeda4b1c5c23c80381ab32a06bde66a1da9a0266a3ae75eff7395c83a09fc"
+            },
+            {
+              "name": "preprocessor_config.json",
+              "size": 476,
+              "sha256": "87f21cf5bc2c54d3932ae6f9c1a7a7bae4fa08f622a78b92242ff291f1aaad3b"
+            },
+            {
+              "name": "tokenizer-compat/chat_template.jinja",
+              "size": 11897,
+              "sha256": "33d8fe1cbc49b3320af4afe54b00b9cb14dbf26745e2284fa601bbf46eb958e0"
+            },
+            {
+              "name": "tokenizer-compat/merges.txt",
+              "size": 3600846,
+              "sha256": "c816d8f77053cf52c4e3f7eca130460b3f6cc72c1eac31bb0251db38a86a75dd"
+            },
+            {
+              "name": "tokenizer-compat/tokenizer.json",
+              "size": 13305274,
+              "sha256": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e"
+            },
+            {
+              "name": "tokenizer-compat/tokenizer_config.json",
+              "size": 8645,
+              "sha256": "316eca8075beddb07a7b31357de252d0a208b9e550d44ec723459e46c8dafda9"
+            },
+            {
+              "name": "tokenizer-compat/vocab.json",
+              "size": 6970804,
+              "sha256": "af00aa80af1c7596b813f6f4123ffc70791aeafcf903f66dc5506cf8d93b7b42"
+            },
+            {
+              "name": "video_preprocessor_config.json",
+              "size": 471,
+              "sha256": "c84e9c5e79d3d05b7cdd19362a03d9b41cc1cc1af4c41b7ddabe399c1628a85a"
+            }
+          ]
+        }
+      },
+      "server_defaults": {
+        "ctx": 131072,
+        "max_num_seqs": 4,
+        "spec_k": 2,
+        "solo_prefill_chunk": 4096
+      }
+    }
+  ]
+}

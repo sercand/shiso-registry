@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T02:10:05.421518Z",
+  "generated_at": "2026-12-04T09:17:27.252417Z",
   "models": [
     {
       "name": "clef",
@@ -621,6 +621,46 @@
       ]
     },
     {
+      "name": "qwen4-35b-a3b",
+      "aliases": [
+        "qwen4"
+      ],
+      "family": "qwen4exp",
+      "min_shiso_version": "0.2.5",
+      "description": "Qwen4 35B-A3B sparse hybrid-attention MoE with SSD-streamed Q8_0 n-gram (PLE) embeddings, built-in MTP draft head and BF16 vision tower",
+      "tags": [
+        "vision",
+        "tools"
+      ],
+      "tasks": [
+        "chat"
+      ],
+      "inputs": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "updated_at": "2026-12-04T09:17:26.789629Z",
+      "manifest": "models/qwen4-35b-a3b/index.json",
+      "manifest_sha256": "c9a90b8ef5317efa83a86a719518472e85dc295f8dedbb15dcc4179098ed875f",
+      "variants": [
+        {
+          "key": "ud-q4_k_xl",
+          "backends": [
+            "metal",
+            "cuda"
+          ],
+          "quant": "UD-Q4_K_XL + Q8_0 PLE",
+          "min_ram_bytes": 34359738368,
+          "disk_bytes": 47406318349,
+          "min_cuda_sm": 80
+        }
+      ]
+    },
+    {
       "name": "rmbg-2.0",
       "aliases": [],
       "family": "birefnet",
@@ -641,9 +681,9 @@
       "outputs": [
         "image"
       ],
-      "updated_at": "2026-12-03T05:10:02+03:00",
+      "updated_at": "2026-12-03T05:21:07+03:00",
       "manifest": "models/rmbg-2.0/index.json",
-      "manifest_sha256": "1dae91b4aea6a0f5019a19c6e4fa36a66edab178cd36bf875507f8c2435a77fb",
+      "manifest_sha256": "b9020a30308c77a67e500a64fb4fbd877cfb34ce52810b4aa990b9e02e4bdbeb",
       "variants": [
         {
           "key": "f32",
