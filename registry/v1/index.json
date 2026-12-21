@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T09:17:27.252417Z",
+  "generated_at": "2026-12-21T05:47:27.858504Z",
   "models": [
     {
       "name": "clef",
@@ -261,6 +261,53 @@
           "quant": "f32",
           "min_ram_bytes": 17179869184,
           "disk_bytes": 6609195628
+        }
+      ]
+    },
+    {
+      "name": "nemochonk-nano-95b-a7b",
+      "aliases": [
+        "nemochonk"
+      ],
+      "family": "nemochonk",
+      "min_shiso_version": "0.2.5",
+      "description": "Mistral NemoChonk-Nano 95B-A7B Preview: hybrid Gated DeltaProduct / sparse-attention MoE with MXFP4 routed experts, built-in MTP draft head and Pixtral-style vision tower",
+      "tags": [
+        "vision",
+        "tools",
+        "reasoning"
+      ],
+      "tasks": [
+        "chat"
+      ],
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "updated_at": "2026-12-21T08:47:15+03:00",
+      "manifest": "models/nemochonk-nano-95b-a7b/index.json",
+      "manifest_sha256": "446e8d56cd25db49a2cde8a990481acc0a48e5e679d46a9573a30db6424b2c2e",
+      "variants": [
+        {
+          "key": "cuda",
+          "backends": [
+            "cuda"
+          ],
+          "quant": "MXFP4 experts + BF16 trunk",
+          "min_ram_bytes": 68719476736,
+          "disk_bytes": 63329287345
+        },
+        {
+          "key": "metal",
+          "backends": [
+            "metal"
+          ],
+          "quant": "MXFP4 experts (SSD-streamed) + BF16 trunk",
+          "min_ram_bytes": 34359738368,
+          "disk_bytes": 63329287345
         }
       ]
     },
@@ -643,9 +690,9 @@
       "outputs": [
         "text"
       ],
-      "updated_at": "2026-12-04T09:17:26.789629Z",
+      "updated_at": "2026-12-04T14:02:39+03:00",
       "manifest": "models/qwen4-35b-a3b/index.json",
-      "manifest_sha256": "c9a90b8ef5317efa83a86a719518472e85dc295f8dedbb15dcc4179098ed875f",
+      "manifest_sha256": "9ab161f4f49815372b89bca14a7ac3acc924a7af0dfc7908d2fdbbce224c90fd",
       "variants": [
         {
           "key": "ud-q4_k_xl",
