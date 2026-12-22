@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "nemochonk-nano-95b-a7b",
   "aliases": [
-    "nemochonk"
+    "nemochonk-nano"
   ],
   "family": "nemochonk",
   "min_shiso_version": "0.2.6",
@@ -114,8 +114,9 @@
       },
       "server_defaults": {
         "ctx": 1048576,
-        "max_num_seqs": 1,
-        "spec_k": 3
+        "max_num_seqs": 4,
+        "spec_k": 3,
+        "gpu_memory_utilization": 0.85
       }
     },
     {
@@ -182,7 +183,7 @@
       },
       "server_defaults": {
         "ctx": 200000,
-        "max_num_seqs": 1,
+        "max_num_seqs": 4,
         "spec_k": 3,
         "expert_residency": "stream",
         "expert_slots": 512
@@ -198,5 +199,5 @@
     "context_length": 1048576
   },
   "published_at": "2026-12-21T08:48:42+03:00",
-  "updated_at": "2026-12-22T19:46:07+03:00"
+  "updated_at": "2026-12-22T19:59:24+03:00"
 }
