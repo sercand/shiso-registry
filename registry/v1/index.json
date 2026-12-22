@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T16:34:02.082297Z",
+  "generated_at": "2026-12-22T16:51:24.285612Z",
   "models": [
     {
       "name": "clef",
@@ -271,7 +271,7 @@
       ],
       "family": "nemochonk",
       "min_shiso_version": "0.2.6",
-      "description": "Mistral NemoChonk-Nano 95B-A7B Preview: hybrid Gated DeltaProduct / sparse-attention MoE with MXFP4 routed experts, built-in MTP draft head and Pixtral-style vision tower. CUDA: optional per-request abliteration (refusal removal) with the X-Shiso-Abliteration header, off by default",
+      "description": "Mistral NemoChonk-Nano 95B-A7B Preview: hybrid Gated DeltaProduct / sparse-attention MoE with MXFP4 routed experts, built-in MTP draft head and Pixtral-style vision tower",
       "tags": [
         "vision",
         "tools",
@@ -287,9 +287,9 @@
       "outputs": [
         "text"
       ],
-      "updated_at": "2026-12-22T19:33:48+03:00",
+      "updated_at": "2026-12-22T19:46:07+03:00",
       "manifest": "models/nemochonk-nano-95b-a7b/index.json",
-      "manifest_sha256": "bbe772a9238cea019b01a2ba65a9fa79d4b29dfd9e006a12e4c925030530d8dd",
+      "manifest_sha256": "c1fd029d15894df25a5c8d59b15ff286a460553b50f0f883610975eb990f71a2",
       "variants": [
         {
           "key": "cuda",
