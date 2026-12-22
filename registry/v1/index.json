@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T16:29:47.075959Z",
+  "generated_at": "2026-12-21T05:47:27.858504Z",
   "models": [
     {
       "name": "clef",
@@ -287,9 +287,9 @@
       "outputs": [
         "text"
       ],
-      "updated_at": "2026-12-21T08:48:42+03:00",
+      "updated_at": "2026-12-21T08:47:15+03:00",
       "manifest": "models/nemochonk-nano-95b-a7b/index.json",
-      "manifest_sha256": "30ede7cbc6837e2078472a4e54bbb9d06597fd3452c7f81a33a7255463c3eb06",
+      "manifest_sha256": "446e8d56cd25db49a2cde8a990481acc0a48e5e679d46a9573a30db6424b2c2e",
       "variants": [
         {
           "key": "cuda",
@@ -307,44 +307,6 @@
           ],
           "quant": "MXFP4 experts (SSD-streamed) + BF16 trunk",
           "min_ram_bytes": 34359738368,
-          "disk_bytes": 63329287345
-        }
-      ]
-    },
-    {
-      "name": "nemochonk-nano-95b-a7b-uncensored",
-      "aliases": [
-        "nemochonk-uncensored"
-      ],
-      "family": "nemochonk",
-      "min_shiso_version": "0.2.6",
-      "description": "Abliterated (refusal-removed) NemoChonk-Nano 95B-A7B Preview by OpenUncensored: hybrid MoE with MXFP4 routed experts, built-in MTP draft head and vision tower. Safety alignment is substantially removed",
-      "tags": [
-        "vision",
-        "tools",
-        "reasoning"
-      ],
-      "tasks": [
-        "chat"
-      ],
-      "inputs": [
-        "text",
-        "image"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "updated_at": "2026-12-22T19:28:46+03:00",
-      "manifest": "models/nemochonk-nano-95b-a7b-uncensored/index.json",
-      "manifest_sha256": "af9290b14feeb8423704dcf8cff8eb94e60ccabcc3b48e6ecdd399e0cb279719",
-      "variants": [
-        {
-          "key": "cuda",
-          "backends": [
-            "cuda"
-          ],
-          "quant": "MXFP4 experts + BF16 trunk",
-          "min_ram_bytes": 68719476736,
           "disk_bytes": 63329287345
         }
       ]
