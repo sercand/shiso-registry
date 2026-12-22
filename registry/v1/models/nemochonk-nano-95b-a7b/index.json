@@ -47,7 +47,7 @@
       "requirements": {
         "min_ram_bytes": 68719476736,
         "recommended_ram_bytes": 103079215104,
-        "disk_bytes": 63330324145
+        "disk_bytes": 63330324225
       },
       "components": {
         "base": {
@@ -110,6 +110,17 @@
               "sha256": "29b6c8b38d933396b2500a77ba1e0b3b6dd9c976b20017ec9aa3bc589165466b"
             }
           ]
+        },
+        "generation_config": {
+          "provider": "shiso",
+          "entry": "generation_config.json",
+          "files": [
+            {
+              "name": "generation_config.json",
+              "size": 80,
+              "sha256": "63f4ce532c82ddd1b70f8cad87d84a5dd5186670e2ad936ae9f9904ace2ca76b"
+            }
+          ]
         }
       },
       "server_defaults": {
@@ -129,7 +140,7 @@
       "requirements": {
         "min_ram_bytes": 34359738368,
         "recommended_ram_bytes": 68719476736,
-        "disk_bytes": 63329287345
+        "disk_bytes": 63329287425
       },
       "components": {
         "base": {
@@ -179,6 +190,17 @@
               "sha256": "27aeaa4a09f008272de4fb4636d39e11822ac0fe6b6c7431344a191d8f1bb70c"
             }
           ]
+        },
+        "generation_config": {
+          "provider": "shiso",
+          "entry": "generation_config.json",
+          "files": [
+            {
+              "name": "generation_config.json",
+              "size": 80,
+              "sha256": "63f4ce532c82ddd1b70f8cad87d84a5dd5186670e2ad936ae9f9904ace2ca76b"
+            }
+          ]
         }
       },
       "server_defaults": {
@@ -199,5 +221,5 @@
     "context_length": 1048576
   },
   "published_at": "2026-12-21T08:48:42+03:00",
-  "updated_at": "2026-12-22T19:59:24+03:00"
+  "updated_at": "2026-12-22T22:55:23+03:00"
 }
