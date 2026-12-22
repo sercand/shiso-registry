@@ -5,8 +5,8 @@
     "nemochonk"
   ],
   "family": "nemochonk",
-  "min_shiso_version": "0.2.5",
-  "description": "Mistral NemoChonk-Nano 95B-A7B Preview: hybrid Gated DeltaProduct / sparse-attention MoE with MXFP4 routed experts, built-in MTP draft head and Pixtral-style vision tower",
+  "min_shiso_version": "0.2.6",
+  "description": "Mistral NemoChonk-Nano 95B-A7B Preview: hybrid Gated DeltaProduct / sparse-attention MoE with MXFP4 routed experts, built-in MTP draft head and Pixtral-style vision tower. CUDA: optional per-request abliteration (refusal removal) with the X-Shiso-Abliteration header, off by default",
   "tags": [
     "vision",
     "tools",
@@ -47,7 +47,7 @@
       "requirements": {
         "min_ram_bytes": 68719476736,
         "recommended_ram_bytes": 103079215104,
-        "disk_bytes": 63329287345
+        "disk_bytes": 63330324145
       },
       "components": {
         "base": {
@@ -95,6 +95,19 @@
               "name": "tekken.json",
               "size": 33528416,
               "sha256": "27aeaa4a09f008272de4fb4636d39e11822ac0fe6b6c7431344a191d8f1bb70c"
+            }
+          ]
+        },
+        "abliteration_edit": {
+          "provider": "huggingface",
+          "repo": "OpenUncensored/NemoChonk-Nano-95B-A7B-Uncensored",
+          "revision": "a9a8737274d631c15ac299a433ce5ef3253b661c",
+          "entry": "abliteration_edit.safetensors",
+          "files": [
+            {
+              "name": "abliteration_edit.safetensors",
+              "size": 1036800,
+              "sha256": "29b6c8b38d933396b2500a77ba1e0b3b6dd9c976b20017ec9aa3bc589165466b"
             }
           ]
         }
@@ -184,6 +197,6 @@
     "active_parameters": 6700000000,
     "context_length": 1048576
   },
-  "published_at": "2026-12-21T08:47:15+03:00",
-  "updated_at": "2026-12-21T08:47:15+03:00"
+  "published_at": "2026-12-21T08:48:42+03:00",
+  "updated_at": "2026-12-22T19:33:48+03:00"
 }
