@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T17:38:00.979077Z",
+  "generated_at": "2026-12-22T20:03:11.56614Z",
   "models": [
     {
       "name": "clef",
@@ -287,9 +287,9 @@
       "outputs": [
         "text"
       ],
-      "updated_at": "2026-12-22T19:59:24+03:00",
+      "updated_at": "2026-12-22T22:55:23+03:00",
       "manifest": "models/nemochonk-nano-95b-a7b/index.json",
-      "manifest_sha256": "cc6ed4e59237292320067c9586779608763e5d5dc590e148373239150987af83",
+      "manifest_sha256": "18fb77a306eb689521f283208a3b5a01fec46a2fd412b0580100e3a7cebfeee6",
       "variants": [
         {
           "key": "cuda",
@@ -298,7 +298,7 @@
           ],
           "quant": "MXFP4 experts + BF16 trunk",
           "min_ram_bytes": 68719476736,
-          "disk_bytes": 63330324145
+          "disk_bytes": 63330324225
         },
         {
           "key": "metal",
@@ -307,7 +307,7 @@
           ],
           "quant": "MXFP4 experts (SSD-streamed) + BF16 trunk",
           "min_ram_bytes": 34359738368,
-          "disk_bytes": 63329287345
+          "disk_bytes": 63329287425
         }
       ]
     },
