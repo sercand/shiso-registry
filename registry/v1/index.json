@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T20:03:11.56614Z",
+  "generated_at": "2026-12-24T06:03:09.579115Z",
   "models": [
     {
       "name": "clef",
@@ -289,7 +289,7 @@
       ],
       "updated_at": "2026-12-22T22:55:23+03:00",
       "manifest": "models/nemochonk-nano-95b-a7b/index.json",
-      "manifest_sha256": "18fb77a306eb689521f283208a3b5a01fec46a2fd412b0580100e3a7cebfeee6",
+      "manifest_sha256": "62a4d0c1796b446b0ce59432fff8c99a5fdb79c35df1aec67bd63744c7d6409e",
       "variants": [
         {
           "key": "cuda",

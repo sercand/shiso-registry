@@ -125,7 +125,7 @@
       },
       "server_defaults": {
         "ctx": 1048576,
-        "max_num_seqs": 4,
+        "max_num_seqs": 8,
         "spec_k": 3,
         "gpu_memory_utilization": 0.85
       }
